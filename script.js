@@ -75,7 +75,7 @@ VERSION:3.0
 FN:TITAN SECURITY & BOUNCERS
 ORG:Titan Security & Bouncers
 TEL;TYPE=CELL:+919876543210
-EMAIL:info@titansecurity.in
+EMAIL:soheltest22@gmail.com
 URL:https://titansecurity.in
 ADR;TYPE=WORK:;;Mumbai;Maharashtra;;India
 NOTE:Professional Security & Bouncer Services
